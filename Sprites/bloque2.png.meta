@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 61b6249b727a46f4ba8892a677c61a0d
+guid: 4b9a2a67e9a9634438c4a9cee8d392e3
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 5177465463586732374
-    second: terreno-removebg-preview_0
+      213: -6646889707459811598
+    second: bloque2_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -113,13 +113,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: terreno-removebg-preview_0
+      name: bloque2_0
       rect:
         serializedVersion: 2
-        x: 66
-        y: 12
-        width: 1214
-        height: 145
+        x: 41
+        y: 54
+        width: 773
+        height: 192
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -128,8 +128,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 659b0f1686d0ad740800000000000000
-      internalID: 5177465463586732374
+      spriteID: 2f668ad170181c3a0800000000000000
+      internalID: -6646889707459811598
       vertices: []
       indices: 
       edges: []
@@ -148,7 +148,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      terreno-removebg-preview_0: 5177465463586732374
+      bloque2_0: -6646889707459811598
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

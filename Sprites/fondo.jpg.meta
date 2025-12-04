@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 22fdd072c833bdc45910d0601a5f1e80
+guid: d27b0af88368d2749814dbec8b680628
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -234173633231173481
-    second: p1_-_copia__2__-_copia-removebg-preview_0
+      213: -408327487947842520
+    second: fondo_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -113,13 +113,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: p1_-_copia__2__-_copia-removebg-preview_0
+      name: fondo_0
       rect:
         serializedVersion: 2
-        x: 60
-        y: 27
-        width: 295
-        height: 473
+        x: 0
+        y: 0
+        width: 528
+        height: 336
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -128,8 +128,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 7984e7f325c00ccf0800000000000000
-      internalID: -234173633231173481
+      spriteID: 82c57d82054555af0800000000000000
+      internalID: -408327487947842520
       vertices: []
       indices: 
       edges: []
@@ -148,7 +148,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      p1_-_copia__2__-_copia-removebg-preview_0: -234173633231173481
+      fondo_0: -408327487947842520
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

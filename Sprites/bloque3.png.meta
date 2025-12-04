@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 7ef0258abae50934daad81b92b26146d
+guid: 2728ab5eb5d6c6b4ca2ed89f2d04e818
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -8890164548988587837
-    second: p1_-_copia__2_-removebg-preview_0
+      213: -6205902777986058291
+    second: bloque3_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -113,13 +113,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: p1_-_copia__2_-removebg-preview_0
+      name: bloque3_0
       rect:
         serializedVersion: 2
-        x: 53
-        y: 59
-        width: 285
-        height: 462
+        x: 41
+        y: 54
+        width: 773
+        height: 192
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -128,8 +128,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 3c0b3ced17acf9480800000000000000
-      internalID: -8890164548988587837
+      spriteID: dc7f78fbd4430e9a0800000000000000
+      internalID: -6205902777986058291
       vertices: []
       indices: 
       edges: []
@@ -148,7 +148,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      p1_-_copia__2_-removebg-preview_0: -8890164548988587837
+      bloque3_0: -6205902777986058291
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
